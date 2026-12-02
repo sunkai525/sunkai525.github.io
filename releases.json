@@ -1,8 +1,89 @@
 [
   {
+    "tag": "v6.2.0",
+    "name": "v6.2.0",
+    "latest": true,
+    "prerelease": false,
+    "date": "2026-12-03",
+    "notesHtml": "<p>版本重构加更新</p>",
+    "source": {
+      "owner": "sunkai525",
+      "repo": "sunkai525.github.io",
+      "url": "https://github.com/sunkai525/sunkai525.github.io/releases/tag/v6.2.0"
+    },
+    "assets": [
+      {
+        "name": "pc28go-desktop-win64-v6.2.0.zip",
+        "size": "—",
+        "url": "https://gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip",
+        "originalUrl": "https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip",
+        "downloads": [
+          {
+            "label": "原始",
+            "url": "https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip",
+            "original": true
+          },
+          {
+            "label": "gh-proxy",
+            "url": "https://gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip"
+          },
+          {
+            "label": "v4",
+            "url": "https://v4.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip"
+          },
+          {
+            "label": "v6",
+            "url": "https://v6.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip"
+          },
+          {
+            "label": "cdn",
+            "url": "https://cdn.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip"
+          },
+          {
+            "label": "axisnow",
+            "url": "https://axisnow.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-win64-v6.2.0.zip"
+          }
+        ]
+      },
+      {
+        "name": "pc28go-desktop-winarm64-v6.2.0.zip",
+        "size": "—",
+        "url": "https://gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip",
+        "originalUrl": "https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip",
+        "downloads": [
+          {
+            "label": "原始",
+            "url": "https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip",
+            "original": true
+          },
+          {
+            "label": "gh-proxy",
+            "url": "https://gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip"
+          },
+          {
+            "label": "v4",
+            "url": "https://v4.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip"
+          },
+          {
+            "label": "v6",
+            "url": "https://v6.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip"
+          },
+          {
+            "label": "cdn",
+            "url": "https://cdn.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip"
+          },
+          {
+            "label": "axisnow",
+            "url": "https://axisnow.gh-proxy.org/https://github.com/sunkai525/sunkai525.github.io/releases/download/v6.2.0/pc28go-desktop-winarm64-v6.2.0.zip"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "tag": "v5.3.36",
     "name": "v5.3.36",
-    "latest": true,
+    "latest": false,
     "prerelease": false,
     "date": "2026-11-16",
     "notesHtml": "<ul><li>一、激活和续期整体换了新服务</li><li>软件改用新的官方服务来核对卡密、看公告、拿更新。旧的发卡后台已经彻底下线。</li><li>卡密现在&quot;核对一次就扣一次使用次数&quot;，并且会定时联网检查是否还有效：被停用、过期、或绑定设备太多，会立刻停止；只有暂时连不上网，才给一段宽限期继续跑。</li><li>设置页能直接看到卡密还剩多少天、已经绑了几台设备、上限多少。</li><li>配置没更新成功时，页面会直接告诉你具体原因，不再默默失败、什么都不显示。</li><li>二、下注策略更好用</li><li>新增&quot;大周期&quot;策略：先等某种开奖结果（大/小/单/双）连续出现几次才启动，进入下注后，连赢或连输满多少轮就自动收手。它和&quot;连赢跳过/连输暂停&quot;不能同时开。</li><li>倍投倍数可以填 1，意思是&quot;永不加大注金&quot;；连开触发、连输暂停、连赢跳过这些机制仍然照常生效。</li><li>选算法从&quot;可多选&quot;改成&quot;只能选一个&quot;。</li><li>修好了一个问题：模拟账户开了大周期后一直卡在&quot;等待触发&quot;、迟迟不下单。</li><li>三、看数据更清楚</li><li>下注记录和复盘里加了&quot;预测&quot;列，能直接看到预测结果；没用的&quot;票数&quot;列去掉了。</li><li>备注列：黑字改成白字；内容太长会自动换行，不会把表格撑得很宽；同一期发生多个策略动作会合并显示，并写明真正触发的那一期（大周期开始/结束、连赢跳过、连输暂停、连开触发、反投）。</li><li>账号卡片上的提示文案做了统一和简化；&quot;看全部日期&quot;和&quot;看某一天&quot;两种视图下列宽保持一致。</li><li>四、运行更稳</li><li>开奖数据全部拉取失败时，会提示你是&quot;确实查不到这期&quot;还是&quot;数据源连不上&quot;，不再只给一片空白。</li><li>修好了一个问题：某些名字里带横杠&quot;-&quot;的账号或平台，运行时会卡住、该停的时候停不下来。</li><li>生成截图时，不再在屏幕上打印账号标识和凭据相关的信息。</li></ul>",
